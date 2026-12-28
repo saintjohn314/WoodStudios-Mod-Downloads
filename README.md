@@ -6,7 +6,7 @@
 **Number 1 mod author for Schedule 1 (most mods on Nexus and Thunderstore).**  
 **Join the Wood Studios Discord (bug reports, mod requests, people to play with): [discord.gg/YfBM87dyYP](https://discord.gg/YfBM87dyYP)**
 
-All 99 of my free mods in one place. They're the same files as on [Thunderstore](https://thunderstore.io/c/schedule-i/).
+All 99 of my free mods in one place, the same files I make for [Thunderstore](https://thunderstore.io/c/schedule-i/).
 
 ## How to install
 
