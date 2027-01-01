@@ -6,7 +6,7 @@
 **Number 1 mod author for Schedule 1 (most mods on Nexus and Thunderstore).**  
 **Join the Wood Studios Discord (bug reports, mod requests, people to play with): [discord.gg/YfBM87dyYP](https://discord.gg/YfBM87dyYP)**
 
-All 99 of my free mods in one place, the same files I make for [Thunderstore](https://thunderstore.io/c/schedule-i/).
+All 100 of my free mods in one place, the same files I make for [Thunderstore](https://thunderstore.io/c/schedule-i/).
 
 ## How to install
 
@@ -48,6 +48,7 @@ Playing with friends? Everybody needs the same mods, and the same version of the
 | **Bounty Hunter** | 1.0.5 | Take bounties from a phone app, track wanted thugs down around Hyland Point, cuff them and bring them to the police station for cash. Rank up from Rookie to Legend. | [Download](https://github.com/saintjohn314/WoodStudios-Mod-Downloads/raw/main/mods/Bounty_Hunter-1.0.5.zip) |
 | **Bowling Lane** | 1.1.0 | A full ten-pin bowling lane for your property: aim, hook and power the ball yourself, real pin action, strikes, spares, a 10-frame score screen over the pins and your high score. | [Download](https://github.com/saintjohn314/WoodStudios-Mod-Downloads/raw/main/mods/Bowling_Lane-1.1.0.zip) |
 | **Brand It** | 1.3.0 | Design your own brand at a Brand Studio: name, stamp, label shape, lettering and colours. | [Download](https://github.com/saintjohn314/WoodStudios-Mod-Downloads/raw/main/mods/Brand_It-1.3.0.zip) |
+| **Brighter Gameplay** | 1.0.0 | Brighter nights and dark corners you can see into, without the washed-out look. Left Alt + Up and Down change it while you play. | [Download](https://github.com/saintjohn314/WoodStudios-Mod-Downloads/raw/main/mods/Brighter_Gameplay-1.0.0.zip) |
 | **Camping Gear** | 1.1.0 | A tent, a sleeping bag and a lantern from the hardware stores. Set up camp anywhere on the map, sleep in the tent or the bag to end the day right there, and light the camp with the lantern. Works on its own. | [Download](https://github.com/saintjohn314/WoodStudios-Mod-Downloads/raw/main/mods/CampingGear-1.1.0.zip) |
 | **Cartel Rising** | 1.1.12 | Found your own cartel. Pick its name, colours and emblem, plant your flag, hire goons and give them jobs (bodyguard, guard, patrol, collector, hit squad), and take the town from the Benzies one hit at a time, while they hit back and try to. | [Download](https://github.com/saintjohn314/WoodStudios-Mod-Downloads/raw/main/mods/Cartel_Rising-1.1.12.zip) |
 | **Cash for Trash** | 1.1.2 | The game's own Cash for Trash machine, sold at both hardware stores for $420. Put it anywhere, drop trash or full bags in, press the button and get paid, 10% more than the town machine. Requires S1API. | [Download](https://github.com/saintjohn314/WoodStudios-Mod-Downloads/raw/main/mods/Cash_for_Trash-1.1.2.zip) |
